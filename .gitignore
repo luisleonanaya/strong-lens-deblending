@@ -1,0 +1,62 @@
+# ============================================================
+# strong-lens-deblending — .gitignore
+# ============================================================
+
+# ---- Dataset images (too large for git) --------------------
+dataset_slsim_multiband_*/
+data/full_observed/
+data/ring_only/
+data/lens_only/
+data/source_unlensed_physical/
+data/metadata/
+*.fits.gz
+
+# ---- Model checkpoints and predictions ---------------------
+results/
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.npy
+predictions/
+checkpoints/
+runs/
+
+# ---- Optuna databases --------------------------------------
+*.db
+optuna_studies/
+
+# ---- Jupyter notebook outputs (keep inputs, strip outputs) -
+# Tip: use nbstripout to auto-strip before committing
+# pip install nbstripout && nbstripout --install
+
+# ---- Python cache ------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ---- Virtual environments ----------------------------------
+.venv/
+venv/
+env/
+.conda/
+
+# ---- OS files ----------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ---- Logs --------------------------------------------------
+*.log
+ray_results/
+lightning_logs/
+
+# ---- Large temporary files ---------------------------------
+*.tmp
+*.bak

@@ -1,0 +1,39 @@
+# ============================================================
+# strong-lens-deblending — Python dependencies
+# ============================================================
+# Install with:  pip install -r requirements.txt
+# Recommended:   use environment.yml with conda instead
+# ============================================================
+
+# Core scientific stack
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+astropy>=5.3
+
+# Image processing
+scikit-image>=0.21
+Pillow>=10.0
+
+# Deep learning (CPU or CUDA — install the CUDA build separately)
+torch>=2.0
+torchvision>=0.15
+pytorch-msssim>=0.2.1
+
+# Hyperparameter optimization
+optuna>=3.3
+
+# Astronomy / simulation
+# slsim — install from source: https://github.com/LSST-strong-lensing/slsim
+# lenstronomy>=1.12
+
+# Jupyter
+jupyter>=1.0
+ipywidgets>=8.0
+nbstripout>=0.6        # strip outputs before git commits
+
+# Utilities
+tqdm>=4.65
+PyYAML>=6.0
+h5py>=3.9

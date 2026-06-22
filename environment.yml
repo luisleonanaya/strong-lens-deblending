@@ -1,0 +1,38 @@
+name: lens-deblending
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+
+  # Scientific stack
+  - numpy>=1.24
+  - scipy>=1.10
+  - pandas>=2.0
+  - matplotlib>=3.7
+  - astropy>=5.3
+  - scikit-image>=0.21
+  - Pillow>=10.0
+  - h5py>=3.9
+  - tqdm>=4.65
+  - PyYAML>=6.0
+
+  # Jupyter
+  - jupyter
+  - ipywidgets
+
+  # PyTorch (CUDA 12.1 — adjust cuda version as needed)
+  - pytorch>=2.0
+  - torchvision>=0.15
+  - pytorch-cuda=12.1
+
+  - pip:
+    - pytorch-msssim>=0.2.1
+    - optuna>=3.3
+    - nbstripout>=0.6
+    # SLSim — install manually from source for dataset generation:
+    # pip install git+https://github.com/LSST-strong-lensing/slsim.git
